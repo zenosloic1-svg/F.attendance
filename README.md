@@ -111,7 +111,7 @@ https://your-live-demo-link.com
 
 - GitHub: [zenosloic1-svg](https://github.com/zenosloic1-svg)
 - GitHub: [ngalamac](https://github.com/ngalamac)
-- GitHub: [yayimbeyderick](https://github.com/yayimbeyderick)
+- GitHub: [yayimbehderick](https://github.com/yayimbehderick-dev)
 
 ## 🔭 Future Features <a name="future-features"></a>
 - QR Code attendance check-in
