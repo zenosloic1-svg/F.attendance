@@ -1,0 +1,15 @@
+C:\Users\DELL\Desktop\ZEN       internship\internshipsummer2026\module2\F.attendance\obj\Debug\net8.0-windows\FaceTrackSplash.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\ZEN       internship\internshipsummer2026\module2\F.attendance\obj\Debug\net8.0-windows\FaceTrackSplash.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\ZEN       internship\internshipsummer2026\module2\F.attendance\obj\Debug\net8.0-windows\FaceTrackSplash.AssemblyInfo.vb
+C:\Users\DELL\Desktop\ZEN       internship\internshipsummer2026\module2\F.attendance\obj\Debug\net8.0-windows\FaceTrackSplash.vbproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\ZEN       internship\internshipsummer2026\module2\F.attendance\obj\Debug\net8.0-windows\FaceTrackSplash.sourcelink.json
+C:\Users\DELL\Desktop\ZEN       internship\internshipsummer2026\module2\F.attendance\bin\Debug\net8.0-windows\FaceTrackSplash.exe
+C:\Users\DELL\Desktop\ZEN       internship\internshipsummer2026\module2\F.attendance\bin\Debug\net8.0-windows\FaceTrackSplash.deps.json
+C:\Users\DELL\Desktop\ZEN       internship\internshipsummer2026\module2\F.attendance\bin\Debug\net8.0-windows\FaceTrackSplash.runtimeconfig.json
+C:\Users\DELL\Desktop\ZEN       internship\internshipsummer2026\module2\F.attendance\bin\Debug\net8.0-windows\FaceTrackSplash.dll
+C:\Users\DELL\Desktop\ZEN       internship\internshipsummer2026\module2\F.attendance\bin\Debug\net8.0-windows\FaceTrackSplash.pdb
+C:\Users\DELL\Desktop\ZEN       internship\internshipsummer2026\module2\F.attendance\obj\Debug\net8.0-windows\FaceTrackSplash.dll
+C:\Users\DELL\Desktop\ZEN       internship\internshipsummer2026\module2\F.attendance\obj\Debug\net8.0-windows\refint\FaceTrackSplash.dll
+C:\Users\DELL\Desktop\ZEN       internship\internshipsummer2026\module2\F.attendance\obj\Debug\net8.0-windows\FaceTrackSplash.pdb
+C:\Users\DELL\Desktop\ZEN       internship\internshipsummer2026\module2\F.attendance\obj\Debug\net8.0-windows\FaceTrackSplash.genruntimeconfig.cache
+C:\Users\DELL\Desktop\ZEN       internship\internshipsummer2026\module2\F.attendance\obj\Debug\net8.0-windows\ref\FaceTrackSplash.dll
