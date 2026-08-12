@@ -1,14 +1,16 @@
-<Project Sdk="Microsoft.NET.Sdk">
-
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
     <TargetFramework>net8.0-windows</TargetFramework>
     <UseWindowsForms>true</UseWindowsForms>
     <RootNamespace>FaceTrackSplash</RootNamespace>
-    <Nullable>disable</Nullable>
-    <ImplicitUsings>false</ImplicitUsings>
-    <ApplicationHighDpiMode>SystemAware</ApplicationHighDpiMode>
-    <StartupObject>FaceTrackSplash.Program</StartupObject>
+    <AssemblyName>FaceTrackSplash</AssemblyName>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Compile Include="Program.vb" />
+    <Compile Include="src\Forms\*.vb" />
+  </ItemGroup>
 </Project>

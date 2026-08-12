@@ -16,7 +16,7 @@ Imports System.Reflection
 <Assembly: System.Reflection.AssemblyCompanyAttribute("FaceTrackSplash"),  _
  Assembly: System.Reflection.AssemblyConfigurationAttribute("Release"),  _
  Assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0"),  _
- Assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f2d162c4e532fd34606e65913fb0b1cbec6526ef"),  _
+ Assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c687dc8e28666287df9bdf45f0bde0288273f0b1"),  _
  Assembly: System.Reflection.AssemblyProductAttribute("FaceTrackSplash"),  _
  Assembly: System.Reflection.AssemblyTitleAttribute("FaceTrackSplash"),  _
  Assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0"),  _
